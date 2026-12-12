@@ -5,8 +5,8 @@
     syncBeltPairs,
     validateMachine,
     type Machine,
-  } from "$lib/domain/machine";
-  import { i18n } from "$lib/i18n/state.svelte";
+  } from "#lib/domain/machine.ts";
+  import { i18n } from "#lib/i18n/state.svelte.ts";
   import BeltPairsEditor from "./BeltPairsEditor.svelte";
   import StackEditor from "./StackEditor.svelte";
   import Switch from "./Switch.svelte";

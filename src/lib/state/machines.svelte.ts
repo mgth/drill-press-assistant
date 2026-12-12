@@ -3,8 +3,8 @@ import {
   createTwoShaftMachine,
   ensurePairNames,
   type Machine,
-} from "$lib/domain/machine";
-import { i18n } from "$lib/i18n/state.svelte";
+} from "#lib/domain/machine.ts";
+import { i18n } from "#lib/i18n/state.svelte.ts";
 
 class MachinesState {
   machines = $state<Machine[]>([]);

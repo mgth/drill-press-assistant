@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { machinesState } from "$lib/state/machines.svelte";
-  import { i18n } from "$lib/i18n/state.svelte";
+  import { machinesState } from "#lib/state/machines.svelte.ts";
+  import { i18n } from "#lib/i18n/state.svelte.ts";
 
   function remove() {
     const current = machinesState.current;

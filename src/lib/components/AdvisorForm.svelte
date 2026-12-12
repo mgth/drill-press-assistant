@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { MATERIALS, vcChipValues, vcMaterial } from "$lib/domain/materials";
-  import { IMPERIAL_DRILLS } from "$lib/domain/units";
-  import { advisorState } from "$lib/state/advisor.svelte";
-  import { i18n } from "$lib/i18n/state.svelte";
+  import { MATERIALS, vcChipValues, vcMaterial } from "#lib/domain/materials.ts";
+  import { IMPERIAL_DRILLS } from "#lib/domain/units.ts";
+  import { advisorState } from "#lib/state/advisor.svelte.ts";
+  import { i18n } from "#lib/i18n/state.svelte.ts";
 
   const fmt = (v: number) => i18n.formatVc(v);
   const vcValues = $derived(vcChipValues(advisorState.carbide, i18n.imperial));

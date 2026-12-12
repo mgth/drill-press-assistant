@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { shaftRpms } from "$lib/domain/calc";
-  import { pairName, type Machine } from "$lib/domain/machine";
-  import { i18n } from "$lib/i18n/state.svelte";
+  import { shaftRpms } from "#lib/domain/calc.ts";
+  import { pairName, type Machine } from "#lib/domain/machine.ts";
+  import { i18n } from "#lib/i18n/state.svelte.ts";
 
   let {
     machine,
