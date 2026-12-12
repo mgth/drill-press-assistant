@@ -1,16 +1,16 @@
 <script lang="ts">
-  import { diameterRanges, formatDeviation, recommend } from "$lib/domain/advisor";
-  import type { Combination } from "$lib/domain/calc";
-  import { pairName, validateMachine, type Machine } from "$lib/domain/machine";
-  import { advisorState, comboKey } from "$lib/state/advisor.svelte";
-  import { machinesState } from "$lib/state/machines.svelte";
-  import AdvisorForm from "$lib/components/AdvisorForm.svelte";
-  import MachineEditor from "$lib/components/MachineEditor.svelte";
-  import MachinePicker from "$lib/components/MachinePicker.svelte";
-  import PulleySchematic from "$lib/components/PulleySchematic.svelte";
-  import SpeedTable from "$lib/components/SpeedTable.svelte";
-  import { getBackend, type PersistedState, type StorageBackend } from "$lib/storage/storage";
-  import { i18n, LOCALES, UNITS, type LocaleId, type UnitsId } from "$lib/i18n/state.svelte";
+  import { diameterRanges, formatDeviation, recommend } from "#lib/domain/advisor.ts";
+  import type { Combination } from "#lib/domain/calc.ts";
+  import { pairName, validateMachine, type Machine } from "#lib/domain/machine.ts";
+  import { advisorState, comboKey } from "#lib/state/advisor.svelte.ts";
+  import { machinesState } from "#lib/state/machines.svelte.ts";
+  import AdvisorForm from "#lib/components/AdvisorForm.svelte";
+  import MachineEditor from "#lib/components/MachineEditor.svelte";
+  import MachinePicker from "#lib/components/MachinePicker.svelte";
+  import PulleySchematic from "#lib/components/PulleySchematic.svelte";
+  import SpeedTable from "#lib/components/SpeedTable.svelte";
+  import { getBackend, type PersistedState, type StorageBackend } from "#lib/storage/storage.ts";
+  import { i18n, LOCALES, UNITS, type LocaleId, type UnitsId } from "#lib/i18n/state.svelte.ts";
 
   let tab = $state<"machine" | "drilling">("machine");
   let backend = $state<StorageBackend | null>(null);

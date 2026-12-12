@@ -1,4 +1,4 @@
-import type { Machine } from "$lib/domain/machine";
+import type { Machine } from "#lib/domain/machine.ts";
 
 export interface AdvisorSettings {
   materialId: string;

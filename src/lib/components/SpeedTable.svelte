@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { formatDeviation, type DiameterRange } from "$lib/domain/advisor";
-  import type { Combination } from "$lib/domain/calc";
-  import type { Machine } from "$lib/domain/machine";
-  import { comboKey } from "$lib/state/advisor.svelte";
-  import { i18n } from "$lib/i18n/state.svelte";
+  import { formatDeviation, type DiameterRange } from "#lib/domain/advisor.ts";
+  import type { Combination } from "#lib/domain/calc.ts";
+  import type { Machine } from "#lib/domain/machine.ts";
+  import { comboKey } from "#lib/state/advisor.svelte.ts";
+  import { i18n } from "#lib/i18n/state.svelte.ts";
   import PulleySchematic from "./PulleySchematic.svelte";
 
   let {

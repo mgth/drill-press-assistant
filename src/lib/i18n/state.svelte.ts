@@ -1,5 +1,5 @@
-import type { Material } from "$lib/domain/materials";
-import { MM_PER_INCH, SFM_PER_M_MIN } from "$lib/domain/units";
+import type { Material } from "#lib/domain/materials.ts";
+import { MM_PER_INCH, SFM_PER_M_MIN } from "#lib/domain/units.ts";
 import { fr, type Strings } from "./fr";
 import { en } from "./en";
 

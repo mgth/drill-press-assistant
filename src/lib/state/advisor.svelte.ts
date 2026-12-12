@@ -1,5 +1,5 @@
-import { CARBIDE_FACTOR, materialById, vcMaterial } from "$lib/domain/materials";
-import type { AdvisorSettings } from "$lib/storage/storage";
+import { CARBIDE_FACTOR, materialById, vcMaterial } from "#lib/domain/materials.ts";
+import type { AdvisorSettings } from "#lib/storage/storage.ts";
 
 class AdvisorState {
   materialId = $state("steel");
